@@ -16,7 +16,7 @@ This controls how many seconds after sunrise before the ambient lights have been
 
 ### Dusk Grace Period
 
-This controls how many seconds before sunset the ambient lights will come up during the [Dusk]https://github.com/otakup0pe/hyperion/wiki/Ambient-Lighting-Patterns#dusk) pattern.
+This controls how many seconds before sunset the ambient lights will come up during the [Dusk](https://github.com/otakup0pe/hyperion/wiki/Ambient-Lighting-Patterns#dusk) pattern.
 
 ## Device Selection
 
