@@ -14,4 +14,4 @@ This period lasts from sunset to shortly before sunrise. During this period, RGB
 
 ### Dawn
 
-This period lasts from slightly before sunrise until sunrise. During this period all dimmable lights will start unt at the current dimmer setting, and fade to off by sunrise. RGB lights will be set to a early-morning color temperature.
+This period lasts from (possibly before) sunrise until a little after sunrise. During this period all dimmable lights will start out at the current dimmer setting, and fade to off by sunrise. RGB lights will be set to a early-morning color temperature.
